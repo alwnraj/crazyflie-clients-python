@@ -1,0 +1,435 @@
+{
+  "reviewed_on": "2026-12-06",
+  "timezone": "America/New_York",
+  "earliest_supported_personal_trace": {
+    "date": "2025-05-15T12:28:18-04:00",
+    "kind": "library clone / setup",
+    "source": "Desktop/drone/crazyflie-lib-python/.git/logs/HEAD",
+    "first_flight_date_established": false
+  },
+  "dating_limits": [
+    "File modification times are surviving artifact dates, not independently verified event or flight dates.",
+    "Firmware TOC caches describe variables and parameters; they contain no measured flight trajectory.",
+    "January plans establish design work; completed task checkboxes do not establish flight validation.",
+    "May 3 d270f2b collected existing changes, as confirmed by the user request in the Cursor transcript.",
+    "No inference of continuous work across gaps; inherited Bitcraze and Ricardo Metral history is not attributed to Alwin.",
+    "The 2025 records do not establish the aircraft model or a first successful flight."
+  ],
+  "local_artifacts": [
+    {
+      "path": "/home/alwin-raj/Desktop/drone/crazyflie-lib-python/.git/logs/HEAD",
+      "mtime": "2025-05-15T12:28:18.663692-04:00",
+      "size_bytes": 218,
+      "sha256": "cddad610815608ed070f7bf465e3ef940b2ae652fb9c83d782a2dc7ab5035446"
+    },
+    {
+      "path": "/home/alwin-raj/.config/cfclient/input/Joystick.json",
+      "mtime": "2025-05-15T12:41:06.033085-04:00",
+      "size_bytes": 2005,
+      "sha256": "e15acb117ea8d93e40a203d98c52cd8da371e35e5f2f092b4bc1eda29ef3483d"
+    },
+    {
+      "path": "/home/alwin-raj/.config/cfclient/cache/E74449A3.json",
+      "mtime": "2025-05-21T13:30:25.269688-04:00",
+      "size_bytes": 103210,
+      "sha256": "44bc1532d4293c312e0e5b783b2b4dc898246b9c9f13ddda15bd388e578e8bf8"
+    },
+    {
+      "path": "/home/alwin-raj/.config/cfclient/cache/47303730.json",
+      "mtime": "2025-05-21T13:30:27.276645-04:00",
+      "size_bytes": 70357,
+      "sha256": "b285465a5cda3387444a49ddfb3755b509780bb13520770bed084e2e32c4d886"
+    },
+    {
+      "path": "/home/alwin-raj/Desktop/AIMSLab/.git/logs/HEAD",
+      "mtime": "2025-12-17T14:38:14.222545-05:00",
+      "size_bytes": 208,
+      "sha256": "3ace86b357c178c1d8040bf7116adcb8515fcb3835523b7dfec5a83225e78d97"
+    },
+    {
+      "path": "/home/alwin-raj/crazyflie-clients-python/.git/logs/HEAD",
+      "mtime": "2026-05-03T16:02:46.644670-04:00",
+      "size_bytes": 1472,
+      "sha256": "11449b1b02ce229c5f4068f50fc911ab0fbd6cfe431757e235e1641628c33d80"
+    },
+    {
+      "path": "/home/alwin-raj/crazyflie-clients-python/src/aimslab/crazyflie-clients-python/src/aimslab/cache/FF55860D.json",
+      "mtime": "2026-01-07T14:01:28.845034-05:00",
+      "size_bytes": 68568,
+      "sha256": "280ad263952e7f7b24775fc59663eb85cc39d4be447c7a08100a3f4f47258c90"
+    },
+    {
+      "path": "/home/alwin-raj/crazyflie-clients-python/src/aimslab/crazyflie-clients-python/src/aimslab/cache/E74449A3.json",
+      "mtime": "2026-01-07T14:01:27.232191-05:00",
+      "size_bytes": 103210,
+      "sha256": "44bc1532d4293c312e0e5b783b2b4dc898246b9c9f13ddda15bd388e578e8bf8"
+    },
+    {
+      "path": "/home/alwin-raj/Desktop/motive-stream/src/crazyflie-pose-stream.cpp",
+      "mtime": "2026-01-13T15:21:52.237274-05:00",
+      "size_bytes": 5318,
+      "sha256": "516bb7c0aaa6374454a17f92b2618d72a898622f58c75c258f1693f9486b774a"
+    },
+    {
+      "path": "/home/alwin-raj/Desktop/motive-stream/bin/crazyflie-pose-stream",
+      "mtime": "2026-01-13T15:22:22.089323-05:00",
+      "size_bytes": 881016,
+      "sha256": "0dbbf33e375926b3e4bff640053cc4455000950e9d619ef5c6b87f2a1a471f51"
+    },
+    {
+      "path": "/home/alwin-raj/Desktop/AIMSLab/crazyflie-clients-python/src/aimslab/extpose-flight.py",
+      "mtime": "2025-12-17T14:38:14.224939-05:00",
+      "size_bytes": 6642,
+      "sha256": "9fe1d80e2cfea5d3583f9d359dfa1300cb9974c30e1d32c765e413a7421257e9"
+    },
+    {
+      "path": "/home/alwin-raj/.cursor/plans/keyboard_drone_control_script_661fa736.plan.md",
+      "mtime": "2026-01-14T14:30:08.832330-05:00",
+      "size_bytes": 3232,
+      "sha256": "b7ce835a675c7d36f520659f994732ac35752b1e848096f09eefb48e22988433"
+    },
+    {
+      "path": "/home/alwin-raj/.cursor/plans/figure-8_flight_plan_8f8c9cf3.plan.md",
+      "mtime": "2026-01-15T15:09:41.263438-05:00",
+      "size_bytes": 5393,
+      "sha256": "cbc7cd97c8b5e1421e21d9d1765d9c7e6ab9c76a717fc864f82c5f01d07ac2b8"
+    },
+    {
+      "path": "/home/alwin-raj/.cursor/plans/hardcode_corner_points_figure8_4971542a.plan.md",
+      "mtime": "2026-01-15T16:10:42.307290-05:00",
+      "size_bytes": 5109,
+      "sha256": "9c042fbc8182a36fd74ab4718823e672374ead3af734f9410686531d0ef04587"
+    },
+    {
+      "path": "/home/alwin-raj/.cursor/projects/home-alwin-raj-crazyflie-clients-python/agent-transcripts/32937ecf-8e9d-4798-9760-832cbfdcaa72/32937ecf-8e9d-4798-9760-832cbfdcaa72.jsonl",
+      "mtime": "2026-05-03T16:03:00.537826-04:00",
+      "size_bytes": 33119,
+      "sha256": "41d0193bcb96ab2a988df3db27ca94b60ce6d9b88548bd371177a80c60a3d283"
+    },
+    {
+      "path": "/home/alwin-raj/.config/cfclient/log/stabilizer.json",
+      "mtime": "2025-05-15T12:41:06.034085-04:00",
+      "size_bytes": 387,
+      "sha256": "18b4ba48593b6ad14f9b5c330d55537b8731bb7e962721027c065503f574403e"
+    },
+    {
+      "path": "/home/alwin-raj/.config/cfclient/log/PID_tuning/Position.json",
+      "mtime": "2025-05-15T12:41:06.033085-04:00",
+      "size_bytes": 959,
+      "sha256": "254b6bbc38b5eb32ca44059534e4281f6068f35562d3cfb11dd338c4af24e350"
+    },
+    {
+      "path": "/home/alwin-raj/crazyflie-clients-python/.venv/pyvenv.cfg",
+      "mtime": "2025-12-23T05:26:58.178789-05:00",
+      "size_bytes": 185,
+      "sha256": "ed106a79e3dff42d81c7b20b04e71057b069a27c9dbbdb08357e54f97d395d3f"
+    },
+    {
+      "path": "/home/alwin-raj/crazyflie-clients-python/.venv/lib/python3.12/site-packages/cflib-0.1.30.dist-info/METADATA",
+      "mtime": "2025-12-23T05:27:28.160611-05:00",
+      "size_bytes": 2983,
+      "sha256": "ec5c87f8b73446e007830168c97f6f0b69448437f0e22d89500623b2b1416a49"
+    },
+    {
+      "path": "/home/alwin-raj/crazyflie-clients-python/.venv/lib/python3.12/site-packages/motioncapture-1.0a4.dist-info/INSTALLER",
+      "mtime": "2026-01-07T13:57:19.255563-05:00",
+      "size_bytes": 4,
+      "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508"
+    },
+    {
+      "path": "/home/alwin-raj/crazyflie-clients-python/.venv/lib/python3.12/site-packages/pynput-1.8.1.dist-info/INSTALLER",
+      "mtime": "2026-01-14T14:33:54.475735-05:00",
+      "size_bytes": 4,
+      "sha256": "ceebae7b8927a3227e5303cf5e0f1f7b34bb542ad7250ac03fbcde36ec2f1508"
+    },
+    {
+      "path": "/home/alwin-raj/crazyflie-clients-python/.venv/lib/python3.12/site-packages/cfclient-2025.12.post1.dev1+g80f135594.d20260115.dist-info/direct_url.json",
+      "mtime": "2026-01-15T15:19:00.178913-05:00",
+      "size_bytes": 86,
+      "sha256": "dcbcc10fbc39ed05666f590ede59024d2153b7c3fe2adca5a621fb641fd20c6a"
+    },
+    {
+      "path": "/home/alwin-raj/crazyflie-clients-python/src/cfclient.egg-info/requires.txt",
+      "mtime": "2026-01-15T15:18:55.330171-05:00",
+      "size_bytes": 395,
+      "sha256": "1843f42683a550ec4a0a4d8a32a94bb274f4bff00b1d7f26ac278fb8ed3175b1"
+    },
+    {
+      "path": "/home/alwin-raj/Desktop/AIMSLab/crazyflie-clients-python/requirements.txt",
+      "mtime": "2025-12-17T14:38:14.224418-05:00",
+      "size_bytes": 706,
+      "sha256": "844bd723541a8b903e08c09ba6ecc92e92abc6d804467058c585ddcdc3011c60"
+    },
+    {
+      "path": "/home/alwin-raj/Desktop/motive-stream/src/UDPConnection.cpp",
+      "mtime": "2025-12-17T14:38:15.299372-05:00",
+      "size_bytes": 2200,
+      "sha256": "06da0fc2e8f53c2b3a745353921474181a25e4a6f65a12cd3ce05995a43fbbbc"
+    },
+    {
+      "path": "/home/alwin-raj/Desktop/drone/crazyflie-lib-python/cflib/crazyflie/high_level_commander.py",
+      "mtime": "2025-05-15T12:28:18.670692-04:00",
+      "size_bytes": 11671,
+      "sha256": "281a116ba2d8312130fbfef81231bac56387b480a5307001d8ee8447d096e5c5"
+    }
+  ],
+  "github_repository_metadata": [
+    {
+      "url": "https://api.github.com/repos/alwnraj/crazyflie-clients-python",
+      "created_at": "2025-08-01T16:13:32Z",
+      "parent": "bitcraze/crazyflie-clients-python"
+    },
+    {
+      "url": "https://api.github.com/repos/alwnraj/AIMSLab-crazyflie",
+      "created_at": "2025-10-09T22:12:49Z",
+      "parent": "RickyMetral/AIMSLab"
+    }
+  ],
+  "git_evidence": [
+    {
+      "commit": "d270f2b1894a9b4b1b291badd0ceef4813e62a6e",
+      "author_date": "2026-05-03T15:46:15-04:00",
+      "committer_date": "2026-05-03T15:46:15-04:00",
+      "author": "Alwin Raj",
+      "subject": "Add aimslab mocap examples, controller tests, and project deps"
+    },
+    {
+      "commit": "349e078dfcd71067b3a20bd405a099bcf68d3243",
+      "author_date": "2026-05-03T15:54:10-04:00",
+      "committer_date": "2026-05-03T15:54:10-04:00",
+      "author": "Alwin Raj",
+      "subject": "gitignore: stop tracking uv.lock"
+    },
+    {
+      "commit": "e801be601a38374eaf0ed088e288282863476f14",
+      "author_date": "2026-05-03T16:19:58-04:00",
+      "committer_date": "2026-05-03T16:19:58-04:00",
+      "author": "Alwin Rajkumar",
+      "subject": "Fix controller safety and mocap trajectory startup"
+    },
+    {
+      "commit": "fdc1ecf4607bdafe1859f54e461427bf2f79722f",
+      "author_date": "2026-05-12T14:15:12-04:00",
+      "committer_date": "2026-05-12T14:15:12-04:00",
+      "author": "Alwin Raj",
+      "subject": "added session.md"
+    }
+  ],
+  "local_pose_stream_comparison": {
+    "base_repository": "/home/alwin-raj/Desktop/AIMSLab",
+    "base_commit": "f9044a44b52f48eca8a1f0d4c95622f0f04ad387",
+    "path": "motive-stream/src/crazyflie-pose-stream.cpp",
+    "only_source_difference": "tracker_name changed from crazyflie to crazyflie_21"
+  },
+  "corner_plan": {
+    "corners": [
+      [
+        0.0271679,
+        0.0212752,
+        0.033564
+      ],
+      [
+        0.0532536,
+        -2.36949,
+        0.0347239
+      ],
+      [
+        1.84964,
+        -2.44459,
+        0.0212208
+      ],
+      [
+        1.96237,
+        -0.0112421,
+        0.0192956
+      ]
+    ],
+    "horizontal_spans_m": [
+      1.9352021,
+      2.4658651999999996
+    ],
+    "meaning": "Historical coordinate extrema from the January plan; not validated tracking coverage or the July flight footprint."
+  },
+  "preservation": {
+    "original_article_backup": "/tmp/crazyflie-early-history-before.html",
+    "original_article_sha256": "904af60ccf8d46957c0c0da4d709f1c03c04664cfaf66f72f57159bc2caee194",
+    "unchanged_material": "Embedded image and SVG; July/August results and October afterword. Earlier overlapping path-startup work consolidated into its existing thematic section."
+  },
+  "expanded_review": {
+    "reviewed_on": "2026-12-06",
+    "article_backup_before_expansion": "/tmp/crazyflie-before-detailed-context.html",
+    "article_backup_sha256": "36aa25afda86e6a8eaddcdc4db3b22b83777332016f9fa3b50cc16f9fe9f3234",
+    "notebook": "crazyflie-early-work-notebook.html",
+    "firmware_tables": {
+      "E74449A3.json": {
+        "groups": 51,
+        "log_definitions": 525
+      },
+      "47303730.json": {
+        "groups": 48,
+        "parameter_definitions": 310
+      }
+    },
+    "may3_file_analyses": [
+      {
+        "path": "check_battery.py",
+        "revision": "d270f2b1894a9b4b1b291badd0ceef4813e62a6e",
+        "sha256": "0c95a4136954504833f392b55c9ec45d8a0c078a7fb496ce7bd01e604389acbb",
+        "purpose": "Battery reading",
+        "analysis": "One-second pm.vbat log period, three-second observation window; printed battery categories are the script\u2019s historical thresholds."
+      },
+      {
+        "path": "check_controller.py",
+        "revision": "d270f2b1894a9b4b1b291badd0ceef4813e62a6e",
+        "sha256": "555a25be31af068fca1fc36ff23f072d1daa96f1c1ce6a993b5c6fa15fd7b162",
+        "purpose": "Device discovery",
+        "analysis": "Queries a joystick-class device and reports its identity and available axes/buttons."
+      },
+      {
+        "path": "demo_controller_live.py",
+        "revision": "d270f2b1894a9b4b1b291badd0ceef4813e62a6e",
+        "sha256": "98c742544eecf4635a5cfee3d203b557cb25c4603af7dae30352a3a53bd8349b",
+        "purpose": "Mapped-input dashboard",
+        "analysis": "10% dead zone; normalized Linux joystick values; early axes 0/1/3/4; May 3 revision changed to 0/1/2/3."
+      },
+      {
+        "path": "test_logitech_controller.py",
+        "revision": "d270f2b1894a9b4b1b291badd0ceef4813e62a6e",
+        "sha256": "7016f0b7c171f616f79d5d723e21e5c47eb6de789d3169a9d0625b8cda8028d2",
+        "purpose": "Raw device inspection",
+        "analysis": "Default js0; ioctl device-name, axes and buttons queries, then raw event display. This is the tool later used when the touch controller was mistaken for the gamepad."
+      },
+      {
+        "path": "test_controller_with_events.py",
+        "revision": "d270f2b1894a9b4b1b291badd0ceef4813e62a6e",
+        "sha256": "224e0ad9c3f16f36a05f00ca3a980a4eb72fb5cfe1095023e8d5e37034877d1c",
+        "purpose": "Timed event test",
+        "analysis": "Default js1, ten-second window; parses eight-byte IhBB events and removes the initialization bit; labels axes 2/3 as the right stick."
+      },
+      {
+        "path": "test_flight_with_controller.py",
+        "revision": "d270f2b1894a9b4b1b291badd0ceef4813e62a6e",
+        "sha256": "1548deb84ba3a05385fe4905654ae801690647245279b3968e9ef3606bb2017c",
+        "purpose": "Manual attitude/thrust",
+        "analysis": "Roll/pitch \u00b130\u00b0, yaw \u00b1200\u00b0/s; nominal 50 Hz. Initial thrust range 10001\u201360000; Start/button 9 stop. RB/button 5 sets an alt_hold flag without implementing altitude feedback."
+      },
+      {
+        "path": "keyboard_flight_control.py",
+        "revision": "d270f2b1894a9b4b1b291badd0ceef4813e62a6e",
+        "sha256": "81623d15ab7f8d671db877c1c364b9bb47b6ea6ba0c65bff73a23bab2cb273ac",
+        "purpose": "Keyboard attitude/thrust",
+        "analysis": "pynput background listener, shared key state, time-based ramps and command limits; thrust persists after key release and reset."
+      },
+      {
+        "path": "test_simple_thrust.py",
+        "revision": "d270f2b1894a9b4b1b291badd0ceef4813e62a6e",
+        "sha256": "d8027f9f31769f241282983c0783909a5fd75f93bdf35d59e7428a4e2fd11e44",
+        "purpose": "Basic motor-command sequence",
+        "analysis": "20000 for 2 s, 35000 for 2 s, another 2 s at 35000, then 20000 for 3 s. The 40000 stage is commented out. Stop/disarm in cleanup."
+      },
+      {
+        "path": "test_high_thrust.py",
+        "revision": "d270f2b1894a9b4b1b291badd0ceef4813e62a6e",
+        "sha256": "e016d331d006f45ebbb25bb792f9958878c9e3639d70dabc6dc68434d0299d8c",
+        "purpose": "Progressive thrust sequence",
+        "analysis": "30000, 35000, 40000, 45000, 48000, 50000, 52000 for 2.5 s each; then 55000 for 3 s. No implemented branch responds to the printed liftoff question."
+      },
+      {
+        "path": "test_flight_sequence.py",
+        "revision": "d270f2b1894a9b4b1b291badd0ceef4813e62a6e",
+        "sha256": "9e48224cf4df428c4e2f63f3ca4e6a777d6a979b88e75fc42240e22137503524",
+        "purpose": "Timed takeoff/right/landing prototype",
+        "analysis": "Base HOVER_THRUST=8000, with voltage-based increments. Fixed-duration commands, not position or height feedback. Three-foot variable is 0.2744; the comment says 0.9144. With a fully charged branch, range(20000,8000,2000) produces no upward-ramp iterations."
+      },
+      {
+        "path": "test_x11.py",
+        "revision": "d270f2b1894a9b4b1b291badd0ceef4813e62a6e",
+        "sha256": "135753e316abcaaaa01689070feb815a09e5cb129d5aca250cd4cce497cdec20",
+        "purpose": "Display-environment check",
+        "analysis": "An ancillary desktop/X11 check, rather than an aircraft experiment."
+      },
+      {
+        "path": "src/aimslab/crazyflie-clients-python/src/aimslab/extpose-flight.py",
+        "revision": "d270f2b1894a9b4b1b291badd0ceef4813e62a6e",
+        "sha256": "e16bb0c58df1686ad5d7b55468a7704b87e93aa23a56778df4c1b181ecd64478",
+        "purpose": "External pose plus MotionCommander",
+        "analysis": "Direct VRPN default, alternative UDP listener, estimator selection 2, quaternion uncertainty 0.008, estimator reset, then 0.5 m MotionCommander sequence."
+      },
+      {
+        "path": "src/aimslab/crazyflie-clients-python/src/aimslab/examples/mocap-extpose-example.py",
+        "revision": "d270f2b1894a9b4b1b291badd0ceef4813e62a6e",
+        "sha256": "4b6e34247bbaccce8efc4ad52ddaed1c28cbfeebbb35304edbf99b3fd7c67ef8",
+        "purpose": "Uploaded trajectory example",
+        "analysis": "Poly4D memory upload, high-level takeoff/trajectory/land, external-pose callback. Direct VRPN and UDP branches apply different coordinate handling."
+      },
+      {
+        "path": "src/aimslab/crazyflie-clients-python/src/aimslab/examples/mocap-extpose-figure8.py",
+        "revision": "d270f2b1894a9b4b1b291badd0ceef4813e62a6e",
+        "sha256": "8ac32e79c87acd9fb3e45b25fa7a54774b3b7baeedc28b54de8e3f1e5b19b68c",
+        "purpose": "Measured-cage figure-eight",
+        "analysis": "Four corners, computed bounds/center/launch point, 16-piece nominal 20 s curve at 1 m in this revision. Static findings are separated below."
+      },
+      {
+        "path": "src/aimslab/crazyflie-clients-python/src/aimslab/examples/mocap-detect-boundaries.py",
+        "revision": "d270f2b1894a9b4b1b291badd0ceef4813e62a6e",
+        "sha256": "4e8237a2dd7841eb8a4219cef4ca79be5bbe71151fcba54a41065eec4f62c15a",
+        "purpose": "Pose sampler and mapping prompt",
+        "analysis": "Looks for trackingVolume; samples 100 frames; prints average/spread and requires manual measurement/mapping. No generated cage scan is established."
+      },
+      {
+        "path": "src/aimslab/crazyflie-clients-python/src/aimslab/examples/mocap-map-boundaries.py",
+        "revision": "d270f2b1894a9b4b1b291badd0ceef4813e62a6e",
+        "sha256": "e61bc6bbd9845f5fb4f0c71a7bc42e87d8e92e3915f6fc940293e7ef4370fb07",
+        "purpose": "Operator-stopped exploration",
+        "analysis": "0.8 m takeoff, steps of 0.1 m with configured speed 0.15 m/s; operator Ctrl+C ends a direction, saves position, requests a return; output name cage_boundaries.json."
+      },
+      {
+        "path": "src/aimslab/crazyflie-clients-python/src/aimslab/examples/mocap-extpose-boundary-aware.py",
+        "revision": "d270f2b1894a9b4b1b291badd0ceef4813e62a6e",
+        "sha256": "68de9c84b8feece7711b0beb82f93c8bf2d2f40f977fcaf2f0c6e3bc60308a4c",
+        "purpose": "Rectangular perimeter example",
+        "analysis": "Configured \u00b11.5 m X/Y, floor 0 and ceiling 2 m; 0.3 m margin; targets inset corners at 0.8 m; travel time distance/0.3 + 1 s and 1 s pauses."
+      }
+    ],
+    "static_code_findings": [
+      "VRPN and UDP coordinate handling differs between the two external-pose examples.",
+      "rotate_quat helper is not invoked on the direct VRPN pose route.",
+      "Keyboard thrust persists after key release and reset.",
+      "Initial F310 mapping uses axes 3/4; May 3 correction uses 2/3.",
+      "High-thrust prompt has no feedback or response-driven break.",
+      "Timed sequence target-height label does not implement altitude feedback.",
+      "Figure-eight hover pause is unused.",
+      "Trajectory validator checks endpoints and its pre-upload invocation is disabled.",
+      "Pose-flow check uses coordinate change rather than measurement timestamps.",
+      "Historical time-scale comment reverses the documented API semantics."
+    ],
+    "search_limits": [
+      "Retained Chrome history starts 2026-09-11; no pre-May6 context supplied.",
+      "No matching earlier Brave history.",
+      "No earlier full dialogue recovered for January plans.",
+      "Other-aircraft PX4/QGroundControl logs and VOXL chat excluded.",
+      "Propguard CAD files lack evidence tying them to Crazyflie."
+    ],
+    "observations_source": {
+      "git_revision": "fdc1ecf",
+      "path": "session.md",
+      "basis": "May 12 committed session notes, distinguished from retrospective static code analysis."
+    }
+  },
+  "editorial_revisions": [
+    {
+      "date": "2026-12-07",
+      "request": "Weave notebook details into the first-person learning journey, retaining specifics and supported outcomes.",
+      "backup": "/tmp/crazyflie-before-story-weave-20261207.html",
+      "backup_sha256": "1eacab275b28d687e911d17ce05e7c9fd41d5574672f7622b91b8b8ec8bd6039",
+      "changes": [
+        "Rewrote the setup, pose, control and cage chapters around connected attempts and lessons.",
+        "Connected the early static-position check to later pose-age logging.",
+        "Connected timed thrust and mislabeled height to later measured altitude control.",
+        "Consolidated trajectory startup, polynomial format and time-scale findings in the path-debugging section.",
+        "Kept static-code findings retrospective; preserved recorded flight results, corner coordinates and visuals."
+      ],
+      "new_historical_claims": false
+    }
+  ]
+}
